@@ -21,7 +21,7 @@
 | 17 |  |  | |  |**S.T3 [Flervalgstest 3](Innlevering5.md)**|
 | 18 |  || |  |   | 
 | 19 |   **S.U4 – [Utfordring 3](Innlevering5.md)** | |  | |**Frist – [Utfordring 3](Innlevering5.md)**  |
-| 20 |  |  |  |  |  **F – Oppsummering av kurset(AM)** |  |
+| 20 |  |  |  |  **F – Oppsummering av kurset(AM)** |  |
 | 21 |  |  |  |  |  | 
 
 
